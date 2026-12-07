@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radarsplit"
+version = "0.1.0"
+description = "How evaluation protocol inflates radar gesture and presence recognition accuracy"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "torch>=2.0",
+  "torchvision",
+  "h5py",
+  "scikit-learn",
+  "pandas",
+  "tabulate",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["radarsplit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
